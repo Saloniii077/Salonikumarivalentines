@@ -1,0 +1,109 @@
+/* Soft floating animation for the card */
+.card {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Romantic glowing border */
+.card {
+  position: relative;
+  animation: float 6s ease-in-out infinite;
+}
+
+
+/* Photo glow */
+.photo {
+  box-shadow: 
+    0 0 0 6px rgba(255, 255, 255, 0.6),
+    0 12px 30px rgba(255, 105, 135, 0.5);
+  transition: transform 0.4s ease;
+}
+
+.photo:hover {
+  transform: scale(1.05) rotate(1deg);
+}
+
+/* Heart pulse on name */
+h1 {
+  position: relative;
+}
+
+h1::after {
+  content: " 💖";
+  display: inline-block;   /* ADD THIS */
+  animation: pulse 1.5s infinite;
+}
+
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* Bio text soft highlight */
+.bio {
+  background: rgba(255, 255, 255, 0.35);
+  padding: 10px 14px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+/* Qualities hover effect */
+.qualities li {
+  transition: all 0.3s ease;
+}
+
+.qualities li:hover {
+  background: linear-gradient(135deg, #ffe1ec, #fff);
+  transform: translateX(6px);
+  box-shadow: 0 8px 20px rgba(255, 95, 158, 0.35);
+}
+
+/* Button heartbeat animation */
+.valentine-btn {
+  animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  10% { transform: scale(1.05); }
+  20% { transform: scale(1); }
+  30% { transform: scale(1.05); }
+  40% { transform: scale(1); }
+}
+
+/* Footer sparkle */
+footer {
+  letter-spacing: 0.5px;
+}
+body {
+  background:
+    radial-gradient(circle at 10% 20%, #ffc0d9 2px, transparent 3px),
+    radial-gradient(circle at 30% 80%, #ffb6d5 2px, transparent 3px),
+    radial-gradient(circle at 70% 30%, #ffd1e8 2px, transparent 3px),
+    radial-gradient(circle at 90% 60%, #ffb6d5 2px, transparent 3px),
+    linear-gradient(135deg, #ff9a9e, #fecfef, #fad0c4);
+  background-size: 120px 120px;
+}
+
+/* Soft hearts background */
+body::before {
+  content: "💗 💕 💖 💞 💘";
+  position: fixed;
+  font-size: 40px;
+  opacity: 0.08;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  pointer-events: none;
+}

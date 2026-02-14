@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saloni | Valentine Date</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <head>
+  <meta charset="UTF-8">
+  <title>Saloni | Valentine Date</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e, #fecfef, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: centre;
+      font-family: 'Poppins', sans-serif;
+      color: #5a1a3c;
+    }
+
+    .card {
+      width: 480px;
+      background: rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(14px);
+      border-radius: 26px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(255, 105, 135, 0.4);
+    }
+
+    .photo {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid rgba(255, 255, 255, 0.9);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .age {
+      font-size: 14px;
+      opacity: 0.8;
+      margin-bottom: 18px;
+    }
+
+    .bio {
+      font-size: 14.5px;
+      line-height: 1.7;
+      margin-bottom: 22px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .qualities li {
+      list-style: none;
+      background: rgba(255, 255, 255, 0.55);
+      margin-bottom: 10px;
+      padding: 11px;
+      border-radius: 14px;
+      font-size: 14px;
+    }
+
+    .valentine-btn {
+      width: 80%;
+      margin-top: 20px;
+      padding: 14px;
+      border: none;
+      border-radius: 35px;
+      background: linear-gradient(135deg, #ff5f9e, #ff86b7);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(255, 95, 158, 0.45);
+      transition: 0.3s;
+    }
+
+    .valentine-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(255, 95, 158, 0.6);
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 12px;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Background Music -->
+>
+<audio id="bgMusic" loop>
+  <source src="Tu_Hai.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  window.addEventListener("click", () => {
+    const music = document.getElementById("bgMusic");
+    music.play();
+  }, { once: true });
+</script>
+
+
+  <div class="card">
+
+    <img src="Saloni.jpeg" alt="Saloni" class="photo">
+
+    <h1>Saloni</h1>
+    <div class="age">18 · Valentine Edition</div>
+
+    <p class="bio">
+      A little cute, A little crazy, and totally real. 
+      I believe a beautiful date begins with respect
+           and a little magic in the moment 💕
+    </p>
+
+    <p class="bio">
+      Looking for someone who believes in 
+               "TRUE LOVE"❤️</p>      
+      <p class="bio">  A life time of Togetherness🤞
+      </p>    
+    <div class="section-title">Things you might like</div>
+
+    <ul class="qualities">
+      <li>💗 Soft-Hearted, Loyal & Emotionally Aware</li>
+      <li>🌸 Caring, Gentle & Understanding</li>
+      <li>✨ Positive Energy & Calm Presence</li>
+      <li>🤍 No Drama, just simple Heart with Genuine Intentions</li>
+    </ul>
+
+    <button class="valentine-btn" onclick="valentine()">
+      Be My Valentine💌
+    </button>
+
+    <footer>
+      Made with love & soft pink vibes 💕
+    </footer>
+
+  </div>
+
+  <script>
+    function valentine() {
+      alert(
+        "💖 Thank you for choosing me 💖\n\n" +
+        "I promise to care for you, to make you smile even on hard days, " +
+        "and to love you more with every heartbeat 💖"
+      );
+    }
+  </script>
+
+</body>
+</html>
